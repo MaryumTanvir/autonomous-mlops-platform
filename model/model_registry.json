@@ -1,0 +1,100 @@
+[
+  {
+    "version": 1,
+    "filename": "model_v1.pkl",
+    "timestamp": "2026-05-26T15:57:31.259176+00:00",
+    "validation_accuracy": 0.8684,
+    "train_accuracy": 0.9671,
+    "algorithm": "RandomForestClassifier",
+    "dataset_size": 190,
+    "hyperparameters": {
+      "n_estimators": 75,
+      "max_depth": 6,
+      "random_state": 42
+    }
+  },
+  {
+    "version": 2,
+    "filename": "model_v2.pkl",
+    "timestamp": "2026-05-26T16:37:58.782948+00:00",
+    "validation_accuracy": 0.8409,
+    "train_accuracy": 0.9886,
+    "algorithm": "RandomForestClassifier",
+    "dataset_size": 220,
+    "hyperparameters": {
+      "n_estimators": 75,
+      "max_depth": 6,
+      "random_state": 42
+    }
+  },
+  {
+    "version": 3,
+    "filename": "model_v3.pkl",
+    "timestamp": "2026-05-26T17:35:33.559387+00:00",
+    "validation_accuracy": 0.9342,
+    "train_accuracy": 0.977,
+    "algorithm": "RandomForestClassifier",
+    "dataset_size": 380,
+    "hyperparameters": {
+      "n_estimators": 75,
+      "max_depth": 6,
+      "random_state": 42
+    }
+  },
+  {
+    "version": 4,
+    "filename": "model_v4.pkl",
+    "timestamp": "2026-05-26T17:36:43.838147+00:00",
+    "validation_accuracy": 0.9359,
+    "train_accuracy": 0.9872,
+    "algorithm": "RandomForestClassifier",
+    "dataset_size": 390,
+    "hyperparameters": {
+      "n_estimators": 75,
+      "max_depth": 6,
+      "random_state": 42
+    }
+  },
+  {
+    "version": 5,
+    "filename": "model_v5.pkl",
+    "timestamp": "2026-05-26T18:09:38.051000+00:00",
+    "validation_accuracy": 0.9146,
+    "train_accuracy": 0.9695,
+    "algorithm": "RandomForestClassifier",
+    "dataset_size": 410,
+    "hyperparameters": {
+      "n_estimators": 75,
+      "max_depth": 6,
+      "random_state": 42
+    }
+  },
+  {
+    "version": 6,
+    "filename": "model_v6.pkl",
+    "timestamp": "2026-05-26T18:10:17.652647+00:00",
+    "validation_accuracy": 0.9167,
+    "train_accuracy": 0.9673,
+    "algorithm": "RandomForestClassifier",
+    "dataset_size": 420,
+    "hyperparameters": {
+      "n_estimators": 75,
+      "max_depth": 6,
+      "random_state": 42
+    }
+  },
+  {
+    "version": 7,
+    "filename": "model_v7.pkl",
+    "timestamp": "2026-06-16T11:28:03.108420+00:00",
+    "validation_accuracy": 0.875,
+    "train_accuracy": 0.9801,
+    "algorithm": "RandomForestClassifier",
+    "dataset_size": 440,
+    "hyperparameters": {
+      "n_estimators": 75,
+      "max_depth": 6,
+      "random_state": 42
+    }
+  }
+]

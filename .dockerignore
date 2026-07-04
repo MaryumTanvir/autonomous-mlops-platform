@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env
+
+# Git
+.git/
+.gitignore
+
+# Tests
+tests/
+
+# Screenshots / docs
+screenshots/
+README.md
+
+# # Data
+# data/
+# *.parquet
+# *.csv
+
+# Model artifacts
+model/metrics/
+model/plots/
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+
+# Jupyter
+*.ipynb
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Pytest cache
+.pytest_cache/
+
+# Mypy cache
+.mypy_cache/
+
+
+# AWS
+.aws/
+
+# Temporary files
+tmp/
+temp/
+

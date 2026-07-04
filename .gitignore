@@ -1,0 +1,25 @@
+__pycache__
+.env
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+venv.bak/
+venv.old/
+.idea/
+.vscode/
+.DS_Store
+*.log
+*.sqlite3
+*.db
+*.bak
+*.swp
+*.swo
+*.tmp
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.backup

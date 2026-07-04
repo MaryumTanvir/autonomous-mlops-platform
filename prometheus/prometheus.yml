@@ -1,0 +1,81 @@
+# =============================================================================
+# Prometheus Configuration — Part 6: MLOps Alerting via Slack
+# =============================================================================
+# Scrapes the EC2-hosted FastAPI inference API for live MLOps metrics.
+# Integrates with Alertmanager for Slack-based alert routing.
+# =============================================================================
+
+global:
+  # How frequently Prometheus scrapes all configured targets
+  scrape_interval: 15s
+
+  # How frequently Prometheus evaluates alert rule expressions
+  evaluation_interval: 15s
+
+  # Labels added to any time series or alerts produced by this Prometheus instance
+  external_labels:
+    monitor: "mlops-alerting"
+    environment: "production"
+
+# ---------------------------------------------------------------------------
+# Alertmanager Integration
+# Routes fired alerts to Alertmanager, which forwards them to Slack.
+# ---------------------------------------------------------------------------
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets:
+            # Alertmanager runs as a Docker Compose service on port 9093
+            - "alertmanager:9093"
+      # Timeout for requests to Alertmanager
+      timeout: 10s
+
+# ---------------------------------------------------------------------------
+# Alert Rule Files
+# Prometheus loads and evaluates these rule files.
+# ---------------------------------------------------------------------------
+rule_files:
+  - "alert_rules.yml"
+
+# ---------------------------------------------------------------------------
+# Scrape Configurations
+# ---------------------------------------------------------------------------
+scrape_configs:
+
+
+  # Scrape the deployed FastAPI inference API on EC2
+  # Exposes: model_accuracy, response_delay_seconds, distribution_drift_detected,
+  #          datalake_unavailable_total, feature_added_total, feature_removed_total
+  - job_name: "mlops-inference-api"
+    metrics_path: /metrics
+    scrape_interval: 15s
+    static_configs:
+      - targets:
+          - "18.235.188.12:8000"
+        labels:
+          service: "inference-api"
+          environment: "production"
+          
+# -------------------------------------------------------------------
+  # Local ingestion pipeline metrics
+  # -------------------------------------------------------------------
+  - job_name: "mlops-ingestion"
+
+    metrics_path: /metrics
+
+    scrape_interval: 15s
+
+    static_configs:
+      - targets:
+          - "host.docker.internal:8001"
+
+        labels:
+          service: "ingestion"
+          environment: "local"
+
+
+  # Scrape Prometheus itself for self-monitoring
+  - job_name: "prometheus"
+    static_configs:
+      - targets:
+          - "localhost:9090"

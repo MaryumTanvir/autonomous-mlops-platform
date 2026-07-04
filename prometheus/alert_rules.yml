@@ -1,0 +1,176 @@
+# =============================================================================
+# Prometheus Alert Rules — Part 6: MLOps Alerting via Slack
+# =============================================================================
+# Updated Version:
+# - Added consistent service labels
+# - Aligned with Grafana dashboard queries
+# - Aligned with Prometheus metrics exposed by:
+#     1. EC2 inference API
+#     2. Local ingestion pipeline
+# - Stable alert expressions for demo/testing
+# =============================================================================
+
+groups:
+
+  # ---------------------------------------------------------------------------
+  # Group 1: Data Lake / Ingestion Health
+  # ---------------------------------------------------------------------------
+  - name: datalake_health
+    interval: 15s
+
+    rules:
+
+      # -----------------------------------------------------------------------
+      # Alert 1: DataLakeUnavailable
+      # Fires when the upstream API returns HTTP 503.
+      # -----------------------------------------------------------------------
+      - alert: DataLakeUnavailable
+        expr: increase(datalake_unavailable_total{service="ingestion"}[1m]) > 0
+        for: 10s
+
+        labels:
+          severity: critical
+          team: mlops
+          component: ingestion
+
+        annotations:
+          summary: "Data lake API is returning 503 errors"
+          description: "Data source returned 503. Check API availability."
+          runbook: "Verify upstream API availability and ingestion connectivity."
+
+  # ---------------------------------------------------------------------------
+  # Group 2: Schema Evolution
+  # ---------------------------------------------------------------------------
+  - name: schema_evolution
+    interval: 15s
+
+    rules:
+
+      # -----------------------------------------------------------------------
+      # Alert 2: FeatureAdded
+      # Fires when a new feature appears in the schema.
+      # -----------------------------------------------------------------------
+      - alert: FeatureAdded
+        expr: feature_added_total{service="ingestion"} > 0
+        for: 10s
+
+        labels:
+          severity: warning
+          team: mlops
+          component: schema
+
+        annotations:
+          summary: "New feature detected in the data schema"
+          description: "New feature detected in schema. Retraining may be required."
+          runbook: "Inspect schema registry and validate downstream compatibility."
+
+      # -----------------------------------------------------------------------
+      # Alert 3: FeatureRemoved
+      # Fires when a feature disappears from the schema.
+      # -----------------------------------------------------------------------
+      - alert: FeatureRemoved
+        expr: feature_removed_total{service="ingestion"} > 0
+        for: 10s
+
+        labels:
+          severity: warning
+          team: mlops
+          component: schema
+
+        annotations:
+          summary: "Feature dropped from the data schema"
+          description: "Feature dropped from schema. Verify pipeline compatibility."
+          runbook: "Validate feature ordering and retrain model if necessary."
+
+  # ---------------------------------------------------------------------------
+  # Group 3: Distribution Drift
+  # ---------------------------------------------------------------------------
+  - name: distribution_drift
+    interval: 15s
+
+    rules:
+
+      # -----------------------------------------------------------------------
+      # Alert 4: DistributionDrift
+      # Fires when drift flag becomes 1.
+      # -----------------------------------------------------------------------
+      - alert: DistributionDrift
+        expr: distribution_drift_detected{service="ingestion"} == 1
+        for: 10s
+
+        labels:
+          severity: critical
+          team: mlops
+          component: drift
+
+        annotations:
+          summary: "Data distribution drift detected"
+          description: "Data distribution drift detected. Model may be stale."
+          runbook: "Inspect baseline vs current batch distributions."
+
+      # -----------------------------------------------------------------------
+      # Alert 5: FeatureDriftDetected
+      # Fires for any non-zero drift value.
+      # -----------------------------------------------------------------------
+      - alert: FeatureDriftDetected
+        expr: distribution_drift_detected{service="ingestion"} > 0
+        for: 10s
+
+        labels:
+          severity: warning
+          team: mlops
+          component: drift
+
+        annotations:
+          summary: "Feature-level drift flagged"
+          description: "Feature-level drift flagged. Investigate upstream data."
+          runbook: "Review feature-wise z-score deviations and drift logs."
+
+  # ---------------------------------------------------------------------------
+  # Group 4: Inference API Performance
+  # ---------------------------------------------------------------------------
+  - name: inference_performance
+    interval: 15s
+
+    rules:
+
+      # -----------------------------------------------------------------------
+      # Alert 6: HighResponseLatency
+      # Fires when P95 latency exceeds 1 second.
+      # -----------------------------------------------------------------------
+      - alert: HighResponseLatency
+        expr: >
+          histogram_quantile(
+            0.95,
+            rate(response_delay_seconds_bucket{service="inference-api"}[5m])
+          ) > 1.0
+
+        for: 10s
+
+        labels:
+          severity: critical
+          team: mlops
+          component: serving
+
+        annotations:
+          summary: "P95 inference latency exceeded 1 second"
+          description: "P95 response latency exceeded 1 second."
+          runbook: "Inspect API performance bottlenecks and system resource usage."
+
+      # -----------------------------------------------------------------------
+      # Alert 7: LowModelAccuracy
+      # Fires when deployed model accuracy drops below threshold.
+      # -----------------------------------------------------------------------
+      - alert: LowModelAccuracy
+        expr: model_accuracy{service="inference-api"} < 0.8
+        for: 10s
+
+        labels:
+          severity: critical
+          team: mlops
+          component: model
+
+        annotations:
+          summary: "Deployed model accuracy is below threshold"
+          description: "Model accuracy dropped below threshold. Retraining workflow initiated."
+          runbook: "Verify retraining pipeline execution and deployment status."

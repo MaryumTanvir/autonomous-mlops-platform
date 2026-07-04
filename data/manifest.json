@@ -1,0 +1,411 @@
+{
+  "current_schema_version": 1,
+  "total_records": 450,
+  "batches": [
+    {
+      "batch_number": 1,
+      "filename": "batch_0001_20260526T161714Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:17:14.909187+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 2,
+      "filename": "batch_0002_20260526T161745Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:17:45.059555+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 3,
+      "filename": "batch_0003_20260526T161815Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:18:15.198704+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 4,
+      "filename": "batch_0004_20260526T161845Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:18:45.341388+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 5,
+      "filename": "batch_0005_20260526T161915Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:19:15.488460+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 6,
+      "filename": "batch_0006_20260526T161945Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:19:45.629369+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 7,
+      "filename": "batch_0007_20260526T162015Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:20:15.770830+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 8,
+      "filename": "batch_0008_20260526T162045Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:20:45.943292+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 9,
+      "filename": "batch_0009_20260526T162116Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:21:16.086268+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 10,
+      "filename": "batch_0010_20260526T162146Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:21:46.225751+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 11,
+      "filename": "batch_0011_20260526T162217Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:22:17.360119+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 12,
+      "filename": "batch_0012_20260526T162247Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:22:47.512525+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 13,
+      "filename": "batch_0013_20260526T163315Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:33:15.521208+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 14,
+      "filename": "batch_0014_20260526T163345Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:33:45.766157+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 15,
+      "filename": "batch_0015_20260526T163415Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:34:15.904572+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 16,
+      "filename": "batch_0016_20260526T163446Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:34:46.044832+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 17,
+      "filename": "batch_0017_20260526T163516Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:35:16.167038+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 18,
+      "filename": "batch_0018_20260526T163546Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:35:46.548300+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 19,
+      "filename": "batch_0019_20260526T163616Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:36:16.751540+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 20,
+      "filename": "batch_0020_20260526T163646Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:36:46.878577+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 21,
+      "filename": "batch_0021_20260526T163717Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:37:17.082766+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 22,
+      "filename": "batch_0022_20260526T163747Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:37:47.222939+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 23,
+      "filename": "batch_0023_20260526T163830Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:38:30.470522+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 24,
+      "filename": "batch_0024_20260526T163900Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:39:00.641719+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 25,
+      "filename": "batch_0025_20260526T163930Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:39:30.765644+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 26,
+      "filename": "batch_0026_20260526T164000Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:40:00.907758+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 27,
+      "filename": "batch_0027_20260526T164031Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:40:31.053039+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 28,
+      "filename": "batch_0028_20260526T164101Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:41:01.233465+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 29,
+      "filename": "batch_0029_20260526T164131Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:41:31.475832+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 30,
+      "filename": "batch_0030_20260526T164201Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:42:01.604531+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 31,
+      "filename": "batch_0031_20260526T164231Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:42:31.750387+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 32,
+      "filename": "batch_0032_20260526T164301Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T16:43:01.890296+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 33,
+      "filename": "batch_0033_20260526T170634Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T17:06:34.640494+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 34,
+      "filename": "batch_0034_20260526T170705Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T17:07:05.113588+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 35,
+      "filename": "batch_0035_20260526T170735Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T17:07:35.336323+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 36,
+      "filename": "batch_0036_20260526T170805Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T17:08:05.805500+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 37,
+      "filename": "batch_0037_20260526T173450Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T17:34:50.563533+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 38,
+      "filename": "batch_0038_20260526T173521Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T17:35:21.987724+00:00",
+      "drift_detected": true,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 39,
+      "filename": "batch_0039_20260526T173637Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T17:36:37.985182+00:00",
+      "drift_detected": true,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 40,
+      "filename": "batch_0040_20260526T180856Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T18:08:56.272762+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 41,
+      "filename": "batch_0041_20260526T180927Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T18:09:27.517169+00:00",
+      "drift_detected": true,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 42,
+      "filename": "batch_0042_20260526T181011Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-05-26T18:10:11.473447+00:00",
+      "drift_detected": true,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 43,
+      "filename": "batch_0043_20260616T112714Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-06-16T11:27:14.228880+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 44,
+      "filename": "batch_0044_20260616T112745Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-06-16T11:27:45.588910+00:00",
+      "drift_detected": true,
+      "schema_changed": false
+    },
+    {
+      "batch_number": 45,
+      "filename": "batch_0045_20260616T113141Z.parquet",
+      "schema_version": 1,
+      "record_count": 10,
+      "timestamp": "2026-06-16T11:31:41.193850+00:00",
+      "drift_detected": false,
+      "schema_changed": false
+    }
+  ]
+}
